@@ -1,4 +1,4 @@
-# 🌍 Trip Mate - Smart Travel Planner
+# Trip Mate - Smart Travel Planner
 
 [ 🇬🇧 English ](#english) | [ 🇹🇷 Türkçe ](#türkçe)
 

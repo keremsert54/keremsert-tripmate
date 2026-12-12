@@ -11,7 +11,7 @@ Trip Mate is a personal web development project designed as a modern platform wh
 
 > **Note:** This project is an open-source travel management platform. It can be run locally by launching both the frontend and backend development servers.
 
-### 🚀 Key Features
+### Key Features
 - ✈️ **Itinerary Creation & Management:** Easily create and edit customized travel itineraries.
 - 🔍 **Discovery & Community Plans:** Explore, discover, and review travel plans created by other users.
 - 💡 **Recommended Itineraries:** View curated and recommended travel itineraries.
@@ -19,7 +19,7 @@ Trip Mate is a personal web development project designed as a modern platform wh
 - 🔗 **Social Sharing:** Easily share travel itineraries with others.
 - 📱 **Responsive UI/UX:** Clean, modern, and user-centric web interface designed for seamless use across different devices.
 
-### ⚙️ Technical Skills & Architecture
+### Technical Skills & Architecture
 - **Frontend Development:** Dynamic, modular UI development using React.js, JavaScript (JSX), and Responsive CSS.
 - **Backend Development:** Scalable server architecture, Actix-web framework, and JSON API integration.
 - **Database Management:** Reliable data structures for users, itineraries, and favorites.
@@ -34,7 +34,7 @@ Trip Mate, kullanıcıların seyahat planlarını kolayca oluşturup yönetebile
 
 > **Not:** Bu proje açık kaynaklı bir seyahat yönetim platformu olup, lokal ortamda hem frontend hem backend sunucuları çalıştırılarak test edilebilir.
 
-### 🚀 Öne Çıkan Özellikler
+###  Öne Çıkan Özellikler
 - ✈️ **Seyahat Rotaları Oluşturma & Düzenleme:** Özel seyahat planlarını kolayca hazırlama ve güncelleme.
 - 🔍 **Keşfet & İncele:** Diğer kullanıcılar tarafından oluşturulan seyahat planlarını keşfetme ve inceleme.
 - 💡 **Önerilen Rotalar:** Öne çıkan seyahat rotalarını görüntüleme.
@@ -42,7 +42,7 @@ Trip Mate, kullanıcıların seyahat planlarını kolayca oluşturup yönetebile
 - 🔗 **Plan Paylaşımı:** Seyahat rotalarını başkalarıyla paylaşma özelliği.
 - 📱 **Kullanıcı Odaklı Tasarım:** Farklı cihazlarla tam uyumlu (responsive), temiz ve modern arayüz.
 
-### ⚙️ Kazanılan Teknik Beceriler & Teknolojiler
+### Kazanılan Teknik Beceriler & Teknolojiler
 - **Ön Yüz (Frontend):** React.js, JavaScript (JSX) ve Modüler CSS ile dinamik kullanıcı arayüzleri.
 - **Arka Plan (Backend):** Ölçeklenebilir sunucu mimarisi, Rust, Actix-web ve JSON API entegrasyonu.
 - **Veritabanı Yönetimi:** Kullanıcı, rota ve favori verilerinin güvenli ve düzenli yönetimi.
@@ -50,7 +50,7 @@ Trip Mate, kullanıcıların seyahat planlarını kolayca oluşturup yönetebile
 
 ---
 
-## 🧪 Installation & Local Setup / Kurulum & Çalıştırma
+## Installation & Local Setup / Kurulum & Çalıştırma
 
 1. **Clone the Repository / Repozitoyu Klonlayın**
    ```bash
@@ -74,7 +74,7 @@ cargo run
 
 ---
 
-## 📦 Proje Yapısı
+## Proje Yapısı
 
 ```
 trip-mate/
@@ -88,7 +88,7 @@ trip-mate/
 ```
 
 
-## 👤 Geliştirici
+## Geliştirici
 
 **Kerem Sert**  
 Information Systems Engineering Student at Piri Reis University (3rd Year)
